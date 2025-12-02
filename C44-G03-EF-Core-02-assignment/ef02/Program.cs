@@ -8,7 +8,7 @@ namespace ITI_CodeFirstApp
 {
     // ----------------- Models -----------------
     public class Student
-    {
+    {        
         [Key]
         public int ID { get; set; }
         public string FName { get; set; } = string.Empty;
